@@ -13,20 +13,14 @@ Plugin theo dõi **Context Window**, **MCP Connectors**, **Prompt Cache Hit Rate
 ## Yêu cầu trên máy cài
 
 - Đã cài **Google Antigravity** (Desktop App hoặc `agy` CLI).
-- Đã cài **Node.js** (khuyến nghị **Node.js 22+** theo target build) và có sẵn lệnh `node` trong `PATH`.
+- Đã cài **Git** và **Node.js** (khuyến nghị **Node.js 22+**) có sẵn lệnh `node` trong `PATH`.
 - Repo đã kèm sẵn bản build `dist/server.mjs` và `dist/app.html`, **không cần** chạy `npm install` hay `npm run build` khi cài để sử dụng.
 
 ---
 
 ## Cài đặt nhanh cho Antigravity trên máy khác
 
-### Cách 1: Cài bằng Antigravity CLI (`agy`) — 1 dòng lệnh
-
-```bash
-agy plugin install https://github.com/LiemGin2/context-monitor
-```
-
-### Cách 2: Cài trực tiếp bằng `git clone` (dùng được kể cả khi chưa cài `agy` CLI)
+### Cách 1: Cài toàn cục bằng `git clone` (1 lệnh — dùng cho mọi máy)
 
 **Windows (PowerShell):**
 
@@ -42,7 +36,17 @@ mkdir -p ~/.gemini/config/plugins
 git clone https://github.com/LiemGin2/context-monitor.git ~/.gemini/config/plugins/context-monitor
 ```
 
-> **Lưu ý cấu trúc thư mục:** Sau khi clone, file `plugin.json`, `mcp_config.json`, `hooks.json` phải nằm trực tiếp bên trong `.../.gemini/config/plugins/context-monitor/`.
+> **Lưu ý cấu trúc thư mục:** Sau khi clone, các tệp `plugin.json`, `mcp_config.json`, `hooks.json` nằm trực tiếp bên trong `.../.gemini/config/plugins/context-monitor/`. Antigravity tự động nhận diện và bật plugin này ngay.
+
+### Cách 2: Cài qua `agy` CLI từ bản clone cục bộ
+
+Nếu muốn kiểm tra manifest và cài thông qua `agy` CLI:
+
+```bash
+git clone https://github.com/LiemGin2/context-monitor.git
+agy plugin validate --strict ./context-monitor
+agy plugin install ./context-monitor
+```
 
 ### Cách 3: Chỉ cài riêng cho 1 dự án (Workspace-only)
 
@@ -64,7 +68,7 @@ git clone https://github.com/LiemGin2/context-monitor.git .agents/plugins/contex
 
 ## Cập nhật lên phiên bản mới
 
-Nếu cài bằng `git clone` vào thư mục `plugins/context-monitor`:
+Nếu cài theo Cách 1:
 
 **Windows (PowerShell):**
 
