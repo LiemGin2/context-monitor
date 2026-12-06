@@ -1,0 +1,11 @@
+{
+  "context-threshold-guard": {
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/context-guard.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}

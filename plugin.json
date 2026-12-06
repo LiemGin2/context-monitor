@@ -1,0 +1,14 @@
+{
+  "name": "context-monitor",
+  "displayName": "Context Monitor",
+  "version": "1.0.0",
+  "description": "Live Context, MCP Connectors, Token Cache & Quota telemetry panel inside Antigravity to work smarter, save tokens, and prevent context bloat.",
+  "author": "LiemGin2",
+  "repository": "https://github.com/LiemGin2/context-monitor",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Mở bảng theo dõi Context Monitor ở khung bên phải",
+    "Phân tích mức dùng context hiện tại và gợi ý cách tiết kiệm token",
+    "Kiểm tra hiệu suất cache và mức tiêu thụ token 5h / 7 ngày gần đây"
+  ]
+}
